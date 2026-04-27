@@ -34,7 +34,7 @@ h1 {color: rgb(201, 167, 232);}
 
 #Skills {
      background-color: rgb(134, 155, 232);
-    padding: 130px;
+    padding: px;
     margin: 60pxs;
     border: 30px solid gray;
     width: auto;
@@ -42,15 +42,15 @@ h1 {color: rgb(201, 167, 232);}
 
 #projects {
     padding: 20px;
-    margin: 1px;
+    margin: 10px;
     border: 2px solid gray;
     text-align: center;
-    color: rgb(110, 88, 133);
+    color: rgb(20, 16, 24);
 
 }
 
 #contact {
-      background-color: rgb(105, 107, 114);
+      background-color: rgb(134, 155, 232);
     padding: 100px;
     margin: 60pxs;
     border: 30px solid gray;
