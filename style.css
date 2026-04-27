@@ -1,4 +1,61 @@
 body{
-background-color: rgb(94, 94, 235);
+background-color: rgb(215, 215, 245);
+padding: 3px;
+
+}
+
+@keyframes bounce {
+    0%, 100% {transform: translateY(0px); }
+    50%     {transform: translateY(-20px);}
+}
+
+.letter {
+    display: inline-block;
+    animation: bounce 0.6s ease-in-out infinite;
+}
+
+
+
+#name {
+    background-color: rgb(122, 145, 226);
+    padding: 20px;
+    margin: 10px;
+    border: 2px solid gray;
+    text-align: center;
+}
+h1 {color: rgb(201, 167, 232);}
+
+.About {
+    color: rgb(35, 17, 196);
+    text-align: center;
+    text-decoration: wavy;
+    text-size-adjust: inherit;
+}
+
+#Skills {
+     background-color: rgb(134, 155, 232);
+    padding: 130px;
+    margin: 60pxs;
+    border: 30px solid gray;
+    width: auto;
+}
+
+#projects {
+    padding: 20px;
+    margin: 1px;
+    border: 2px solid gray;
+    text-align: center;
+    color: rgb(110, 88, 133);
+
+}
+
+#contact {
+      background-color: rgb(105, 107, 114);
+    padding: 100px;
+    margin: 60pxs;
+    border: 30px solid gray;
+    -moz-text-decoration-style: solid;
+    text-shadow: 0cqmax;
+    width: auto;
 
 }
